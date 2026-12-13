@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06070b"/>
+      <stop offset="1" stop-color="#0d1120"/>
+    </linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2f6bff"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1010" cy="90" r="260" fill="#2f6bff" opacity="0.18"/>
+  <circle cx="120" cy="580" r="240" fill="#7c3aed" opacity="0.18"/>
+  <rect x="80" y="216" width="76" height="76" rx="20" fill="url(#ac)"/>
+  <text x="104" y="271" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="bold" fill="#fff">N</text>
+  <text x="180" y="272" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="bold" fill="#eef1f8">Nethum Digital</text>
+  <text x="82" y="350" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#98a2b8">نيثوم الرقمية · نحوّل الأفكار إلى حلول رقمية</text>
+  <text x="82" y="410" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#8ab0ff">Web · AI · Design · Games</text>
+  <rect x="82" y="470" width="300" height="6" rx="3" fill="url(#ac)"/>
+</svg>
