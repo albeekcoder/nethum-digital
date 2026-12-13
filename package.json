@@ -1,0 +1,11 @@
+{
+  "name": "nethum-digital",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nethum Digital static marketing site (Arabic/English, no build step)",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "serve": "npx --yes serve . -l 8080"
+  },
+  "license": "MIT"
+}
